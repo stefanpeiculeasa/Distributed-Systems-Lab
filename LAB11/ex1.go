@@ -23,7 +23,7 @@ func main() {
 	}
 
 	nb := make([][]int, m)
-	// ch[i][j] = canal de la i la j
+	// ch[i][j] kanal de la i la j
 	ch := make([]map[int]chan []float64, m)
 	for i := range ch {
 		ch[i] = map[int]chan []float64{}
